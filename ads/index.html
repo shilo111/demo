@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>reviewPilot — Ads</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin:0; padding:0; background:#0a0a0a; color:#f6f4ef; font-family: 'Heebo', system-ui, sans-serif; min-height:100vh; }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 40px 28px 80px; }
+  h1 { font-size: 28px; font-weight: 700; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .sub { color: #9a958a; font-size: 14px; margin-bottom: 36px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  .card {
+    background: #141311;
+    border: 1px solid #252320;
+    border-radius: 16px;
+    padding: 18px;
+    display: flex; flex-direction: column; gap: 14px;
+  }
+  .card h2 { font-size: 18px; margin: 0; font-weight: 600; }
+  .card .kicker { font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px; color: #8b867c; text-transform: uppercase; letter-spacing: 0.08em; }
+  .frame {
+    aspect-ratio: 9/16;
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #000;
+    border: 1px solid #252320;
+  }
+  .frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .card p { margin: 0; color: #b7b1a4; font-size: 13px; line-height: 1.5; }
+  .card .open {
+    align-self: flex-start;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 7px 12px; border-radius: 8px;
+    background: #f6f4ef; color: #141311;
+    font-size: 13px; font-weight: 500; text-decoration: none;
+  }
+  .meta { display: flex; gap: 12px; color: #8b867c; font-family: 'Geist Mono', ui-monospace, monospace; font-size: 11px; }
+  .meta span { display: inline-flex; align-items: center; gap: 6px; }
+  .dot { width: 6px; height: 6px; border-radius: 50%; background: #4ea374; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>reviewPilot · פרסומות</h1>
+  <div class="sub">שתי וריאציות בפורמט 9:16 מוכנות לטיקטוק / Instagram Reels. לחצו רווח להפעלה, גררו על ציר הזמן לדילוג.</div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="kicker">Ad 01 · Drama</div>
+      <h2>"החמצת הלקוח"</h2>
+      <div class="frame"><iframe src="ad-01-missed-customer.html" title="Ad 01"></iframe></div>
+      <p>ספירה לאחור דרמטית: ביקורת מגיעה, הזמן עובר, הלקוח נעלם — ואז reviewPilot חוסם את הזמן ומציל את הרגע. פחות מ־20 שניות, קצב מהיר, פאנץ' חזק.</p>
+      <div class="meta">
+        <span><span class="dot"></span>9:16 · 1080×1920</span>
+        <span>~18s</span>
+      </div>
+      <a class="open" href="ad-01-missed-customer.html" target="_blank">פתיחה במסך מלא ↗</a>
+    </div>
+
+    <div class="card">
+      <div class="kicker">Ad 02 · Day-in-the-life</div>
+      <h2>"יום של בעלת עסק"</h2>
+      <div class="frame"><iframe src="ad-02-day-in-life.html" title="Ad 02"></iframe></div>
+      <p>POV רגוע ואמין: בעלת מספרה בעומס. הודעה קופצת, ביקורת מחכה, וreviewPilot עונה לבד ברקע. מסתיים על דירוג שעולה ולקוחה חדשה שמזמינה תור.</p>
+      <div class="meta">
+        <span><span class="dot"></span>9:16 · 1080×1920</span>
+        <span>~20s</span>
+      </div>
+      <a class="open" href="ad-02-day-in-life.html" target="_blank">פתיחה במסך מלא ↗</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
